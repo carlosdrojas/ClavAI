@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 512 512'>
+      <rect width='512' height='512' rx='76.8' fill='#2563eb'/>
+      <text x='50%' y='52%' text-anchor='middle' dominant-baseline='central' font-family='system-ui,sans-serif' font-weight='bold' font-size='143.36' fill='white'>C</text>
+      <text x='50%' y='76%' text-anchor='middle' font-family='system-ui,sans-serif' font-size='51.2' fill='rgba(255,255,255,0.8)'>ClavAI</text>
+    </svg>
